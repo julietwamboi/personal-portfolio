@@ -1,0 +1,64 @@
+body{
+    background-color:antiquewhite;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+header{
+    background-color:darksalmon;
+    text-align: center;
+    color: brown;
+    padding:10px 0;
+}
+nav ul {
+    list-style: none;
+}
+nav ul li{
+    display: inline;
+    margin: 0 15px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    border-radius: 5px;
+}
+nav ul li a:hover{
+    background-color: black;
+    color: plum;
+}
+main{
+    width: 80%;
+    margin: 30px auto;
+}
+section{
+    border: 1px solid purple;
+    margin-bottom: 30px;
+    padding: 15px;
+    box-shadow: 2px 2px 2px crimson;
+}
+
+h2{
+    color:orangered;
+}
+h3{
+    color:orangered;
+}
+.proj{
+    background-color:pink;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid purple;
+    box-shadow: 5px 5px 5px red;
+}
+footer{
+    background-color:black;
+    text-align: center;
+    padding: 10px;
+    color: crimson;
+}
+#contact{
+    text-align: center;
+}
+
+
+
